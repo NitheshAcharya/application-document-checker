@@ -1,0 +1,18 @@
+{
+  "scholarship": "Sample Scholarship",
+  "documents": [
+    {
+      "id": "marks_card",
+      "label": "Marks card",
+      "max_kb": 500,
+      "check_name": true
+    },
+    {
+      "id": "income_cert",
+      "label": "Income certificate",
+      "max_kb": 500,
+      "check_name": true,
+      "check_validity": true
+    }
+  ]
+}
